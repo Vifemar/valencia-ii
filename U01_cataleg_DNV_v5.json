@@ -1,0 +1,212 @@
+[
+  {
+    "id": "U01-AUD-001",
+    "word": "terra",
+    "file": "terra.mp3",
+    "confirmed": true,
+    "answer": 0
+  },
+  {
+    "id": "U01-AUD-002",
+    "word": "també",
+    "file": "també.mp3",
+    "confirmed": false,
+    "answer": 1
+  },
+  {
+    "id": "U01-AUD-003",
+    "word": "porta",
+    "file": "porta.mp3",
+    "confirmed": true,
+    "answer": 2
+  },
+  {
+    "id": "U01-AUD-004",
+    "word": "cançó",
+    "file": "cançó.mp3",
+    "confirmed": false,
+    "answer": 3
+  },
+  {
+    "id": "U01-AUD-005",
+    "word": "mèrit",
+    "file": "mèrit.mp3",
+    "confirmed": false,
+    "answer": 0
+  },
+  {
+    "id": "U01-AUD-006",
+    "word": "món",
+    "file": "món.mp3",
+    "confirmed": false,
+    "answer": 3
+  },
+  {
+    "id": "U01-AUD-007",
+    "word": "arròs",
+    "file": "arròs.mp3",
+    "confirmed": false,
+    "answer": 2
+  },
+  {
+    "id": "U01-AUD-008",
+    "word": "només",
+    "file": "només.mp3",
+    "confirmed": false,
+    "answer": 1
+  },
+  {
+    "id": "U01-AUD-009",
+    "word": "cel",
+    "file": "cel.mp3",
+    "confirmed": false,
+    "answer": 0
+  },
+  {
+    "id": "U01-AUD-010",
+    "word": "emoció",
+    "file": "emoció.mp3",
+    "confirmed": false,
+    "answer": 3
+  },
+  {
+    "id": "U01-AUD-011",
+    "word": "història",
+    "file": "història.mp3",
+    "confirmed": false,
+    "answer": 2
+  },
+  {
+    "id": "U01-AUD-012",
+    "word": "després",
+    "file": "després.mp3",
+    "confirmed": false,
+    "answer": 1
+  },
+  {
+    "id": "U01-AUD-013",
+    "word": "mel",
+    "file": "mel1.mp3",
+    "confirmed": true,
+    "answer": 0
+  },
+  {
+    "id": "U01-AUD-014",
+    "word": "botó",
+    "file": "botó.mp3",
+    "confirmed": false,
+    "answer": 3
+  },
+  {
+    "id": "U01-AUD-015",
+    "word": "això",
+    "file": "això.mp3",
+    "confirmed": false,
+    "answer": 2
+  },
+  {
+    "id": "U01-AUD-016",
+    "word": "bé",
+    "file": "bé.mp3",
+    "confirmed": false,
+    "answer": 1
+  },
+  {
+    "id": "U01-AUD-017",
+    "word": "pèrdua",
+    "file": "pèrdua.mp3",
+    "confirmed": false,
+    "answer": 0
+  },
+  {
+    "id": "U01-AUD-018",
+    "word": "camió",
+    "file": "camió.mp3",
+    "confirmed": false,
+    "answer": 3
+  },
+  {
+    "id": "U01-AUD-019",
+    "word": "memòria",
+    "file": "memòria.mp3",
+    "confirmed": false,
+    "answer": 2
+  },
+  {
+    "id": "U01-AUD-020",
+    "word": "anglés",
+    "file": "anglés.mp3",
+    "confirmed": false,
+    "answer": 1
+  },
+  {
+    "id": "U01-AUD-021",
+    "word": "èxit",
+    "file": "èxit.mp3",
+    "confirmed": false,
+    "answer": 0
+  },
+  {
+    "id": "U01-AUD-022",
+    "word": "avió",
+    "file": "avió.mp3",
+    "confirmed": false,
+    "answer": 3
+  },
+  {
+    "id": "U01-AUD-023",
+    "word": "fort",
+    "file": "fort.mp3",
+    "confirmed": false,
+    "answer": 2
+  },
+  {
+    "id": "U01-AUD-024",
+    "word": "comprén",
+    "file": "comprén.mp3",
+    "confirmed": false,
+    "answer": 1
+  },
+  {
+    "id": "U01-AUD-025",
+    "word": "tècnica",
+    "file": "tècnica.mp3",
+    "confirmed": false,
+    "answer": 0
+  },
+  {
+    "id": "U01-AUD-026",
+    "word": "balcó",
+    "file": "balcó.mp3",
+    "confirmed": false,
+    "answer": 3
+  },
+  {
+    "id": "U01-AUD-027",
+    "word": "escola",
+    "file": "escola.mp3",
+    "confirmed": false,
+    "answer": 2
+  },
+  {
+    "id": "U01-AUD-028",
+    "word": "tres",
+    "file": "tres.mp3",
+    "confirmed": false,
+    "answer": 1
+  },
+  {
+    "id": "U01-AUD-029",
+    "word": "pètal",
+    "file": "pètal.mp3",
+    "confirmed": false,
+    "answer": 0
+  },
+  {
+    "id": "U01-AUD-030",
+    "word": "tardor",
+    "file": "tardor.mp3",
+    "confirmed": false,
+    "answer": 3
+  }
+]

@@ -1,0 +1,2087 @@
+{
+  "2": [
+    {
+      "id": "U2-V30-001",
+      "ref": "2.1",
+      "q": "Què és el substrat?",
+      "options": [
+        "Influència de la llengua anterior sobre la que la substitueix",
+        "Influència exclusiva de la llengua escrita",
+        "Una varietat de registre"
+      ],
+      "feedback": "El substrat és la petjada de la llengua prèvia en la nova llengua."
+    },
+    {
+      "id": "U2-V30-002",
+      "ref": "2.1",
+      "q": "De quina llengua deriva el català?",
+      "options": [
+        "Del llatí vulgar",
+        "Del grec clàssic",
+        "De l'àrab"
+      ],
+      "feedback": "És una llengua romànica formada per evolució del llatí parlat."
+    },
+    {
+      "id": "U2-V30-003",
+      "ref": "2.1",
+      "q": "Què designa l'adstrat?",
+      "options": [
+        "Influència entre llengües en contacte",
+        "La desaparició de tota variació",
+        "La llengua anterior substituïda"
+      ],
+      "feedback": "L'adstrat és la influència per contacte entre llengües coexistents."
+    },
+    {
+      "id": "U2-V30-004",
+      "ref": "2.1",
+      "q": "Quin fet afavorí l'expansió medieval del català al territori valencià?",
+      "options": [
+        "La conquesta i repoblació del segle XIII",
+        "La Revolució Industrial",
+        "La guerra de 1936"
+      ],
+      "feedback": "La conquesta de Jaume I i els processos de repoblació contribuïren a la configuració lingüística."
+    },
+    {
+      "id": "U2-V30-005",
+      "ref": "2.1",
+      "q": "Quin autor s'associa al segle d'or valencià?",
+      "options": [
+        "Ausiàs March",
+        "Joan Fuster",
+        "Mercè Rodoreda"
+      ],
+      "feedback": "March és un autor del segle XV, període d'esplendor literària."
+    },
+    {
+      "id": "U2-V30-006",
+      "ref": "2.2",
+      "q": "Quina grafia és correcta?",
+      "options": [
+        "lingüística",
+        "linguística",
+        "lingüistica"
+      ],
+      "feedback": "La dièresi indica que la u es pronuncia en güi. La i tònica porta accent perquè lingüística (lin-güís-ti-ca) és esdrúixola."
+    },
+    {
+      "id": "U2-V30-007",
+      "ref": "2.2",
+      "q": "Quina forma és correcta?",
+      "options": [
+        "raïm",
+        "raim",
+        "ràim"
+      ],
+      "feedback": "La dièresi indica que la i no forma diftong amb la a."
+    },
+    {
+      "id": "U2-V30-008",
+      "ref": "2.2",
+      "q": "Completa: No sé ___ vols.",
+      "options": [
+        "què",
+        "que",
+        "qué"
+      ],
+      "feedback": "El pronom interrogatiu tònic què porta accent greu per convenció ortogràfica."
+    },
+    {
+      "id": "U2-V30-009",
+      "ref": "2.2",
+      "q": "Quina forma és correcta?",
+      "options": [
+        "l'home",
+        "el home",
+        "l home"
+      ],
+      "feedback": "L'article masculí s'apostrofa davant de vocal o h muda."
+    },
+    {
+      "id": "U2-V30-010",
+      "ref": "2.2",
+      "q": "Completa: Vaig ___ mercat.",
+      "options": [
+        "al",
+        "a el",
+        "a'l"
+      ],
+      "feedback": "La preposició a i l'article el es contrauen en al."
+    },
+    {
+      "id": "U2-V30-011",
+      "ref": "2.2",
+      "q": "Quina forma és correcta?",
+      "options": [
+        "la universitat",
+        "l'universitat",
+        "la'niversitat"
+      ],
+      "feedback": "L'article femení no s'apostrofa davant de u àtona."
+    },
+    {
+      "id": "U2-V30-012",
+      "ref": "2.2",
+      "q": "Quina forma és correcta?",
+      "options": [
+        "vint-i-dos",
+        "vint i dos",
+        "vintidos"
+      ],
+      "feedback": "El guionet uneix desenes i unitats segons la regla D-U-C."
+    },
+    {
+      "id": "U2-V30-013",
+      "ref": "2.3",
+      "q": "Què és el tema d'un text?",
+      "options": [
+        "La idea central formulada sintèticament",
+        "Una opinió sobre el text",
+        "La llista de paraules difícils"
+      ],
+      "feedback": "El tema sintetitza el sentit global, no el judici del lector."
+    },
+    {
+      "id": "U2-V30-014",
+      "ref": "2.3",
+      "q": "Què cal evitar en un resum objectiu?",
+      "options": [
+        "Introduir opinions pròpies",
+        "Seleccionar idees essencials",
+        "Reformular amb paraules pròpies"
+      ],
+      "feedback": "Un resum ha de ser fidel al contingut i no introduir valoracions personals."
+    },
+    {
+      "id": "U2-V30-015",
+      "ref": "2.3",
+      "q": "Què descriu l'estructura externa?",
+      "options": [
+        "La distribució visible en paràgrafs o parts",
+        "Les relacions lògiques entre idees",
+        "La intenció del lector"
+      ],
+      "feedback": "L'estructura externa és la disposició formal visible."
+    },
+    {
+      "id": "U2-V30-016",
+      "ref": "2.3",
+      "q": "Què descriu l'estructura interna?",
+      "options": [
+        "L'organització i relació de les idees",
+        "El nombre de línies exclusivament",
+        "La mida de la lletra"
+      ],
+      "feedback": "L'estructura interna atén la progressió del contingut."
+    },
+    {
+      "id": "U2-V30-017",
+      "ref": "2.4",
+      "q": "Quina característica és pròpia de les avantguardes?",
+      "options": [
+        "Experimentació i ruptura amb convencions",
+        "Imitació obligatòria dels clàssics",
+        "Rebuig de tota innovació"
+      ],
+      "feedback": "Les avantguardes qüestionen formes artístiques establides."
+    },
+    {
+      "id": "U2-V30-018",
+      "ref": "2.4",
+      "q": "Quina conseqüència cultural tingué la Guerra Civil i la dictadura?",
+      "options": [
+        "Repressió i exili de molts escriptors",
+        "Expansió lliure de totes les llengües",
+        "Desaparició de tota producció literària"
+      ],
+      "feedback": "La repressió i l'exili dificultaren la continuïtat cultural, però no eliminaren tota producció."
+    },
+    {
+      "id": "U2-V30-019",
+      "ref": "2.4",
+      "q": "Quin moviment experimentà amb el cal·ligrama?",
+      "options": [
+        "Avantguardes",
+        "Realisme medieval",
+        "Noucentisme exclusivament"
+      ],
+      "feedback": "El cal·ligrama combina disposició visual i text, recurs emprat per les avantguardes."
+    },
+    {
+      "id": "U2-V30-020",
+      "ref": "2.4",
+      "q": "Què significa contextualitzar una obra?",
+      "options": [
+        "Relacionar-la amb el marc històric i literari",
+        "Enumerar només els personatges",
+        "Copiar-ne el títol"
+      ],
+      "feedback": "Contextualitzar implica explicar les relacions pertinents entre obra i entorn."
+    },
+    {
+      "id": "U2-V30-021",
+      "ref": "2.5",
+      "q": "Què és una paràfrasi?",
+      "options": [
+        "Reformulació que manté el sentit",
+        "Còpia literal",
+        "Opinió sense relació amb l'original"
+      ],
+      "feedback": "La paràfrasi expressa el mateix contingut amb una formulació diferent."
+    },
+    {
+      "id": "U2-V30-022",
+      "ref": "2.5",
+      "q": "Què busca la mediació lingüística?",
+      "options": [
+        "Facilitar la comprensió adaptant el missatge al destinatari",
+        "Complicar el vocabulari",
+        "Eliminar tota informació"
+      ],
+      "feedback": "La mediació adapta la informació a les necessitats del destinatari."
+    },
+    {
+      "id": "U2-V30-023",
+      "ref": "2.5",
+      "q": "Quina acció és pròpia de la síntesi?",
+      "options": [
+        "Integrar les idees essencials",
+        "Copiar tots els detalls",
+        "Afegir dades inventades"
+      ],
+      "feedback": "Sintetitzar és seleccionar i integrar informació rellevant."
+    },
+    {
+      "id": "U2-V31-1-01",
+      "ref": "2.1",
+      "q": "Què és una llengua romànica?",
+      "options": [
+        "Una llengua derivada del llatí",
+        "Una llengua inventada al Renaixement",
+        "Una llengua que usa alfabet grec"
+      ],
+      "feedback": "La filiació romànica es determina per l'origen històric, no per l'alfabet."
+    },
+    {
+      "id": "U2-V31-1-02",
+      "ref": "2.1",
+      "q": "Què és el superstrat?",
+      "options": [
+        "Influència d'una llengua arribada posteriorment que no substitueix la local",
+        "La primera llengua d'un infant",
+        "Un registre formal"
+      ],
+      "feedback": "El superstrat deixa empremtes en la llengua que perdura."
+    },
+    {
+      "id": "U2-V31-1-03",
+      "ref": "2.1",
+      "q": "Quina parella comparteix origen romànic?",
+      "options": [
+        "Català i portugués",
+        "Català i alemany",
+        "Català i àrab"
+      ],
+      "feedback": "Català i portugués provenen del llatí."
+    },
+    {
+      "id": "U2-V31-1-04",
+      "ref": "2.1",
+      "q": "Quina funció tingué la Cancelleria Reial medieval?",
+      "options": [
+        "Afavorir models de llengua escrita administrativa",
+        "Crear el llatí vulgar",
+        "Eliminar la literatura"
+      ],
+      "feedback": "La documentació administrativa contribuí a consolidar usos escrits."
+    },
+    {
+      "id": "U2-V31-1-05",
+      "ref": "2.1",
+      "q": "Què estudia la diacronia?",
+      "options": [
+        "Els canvis de la llengua al llarg del temps",
+        "Només la pronunciació actual",
+        "Només el registre familiar"
+      ],
+      "feedback": "La perspectiva diacrònica estudia l'evolució històrica."
+    },
+    {
+      "id": "U2-V31-2-01",
+      "ref": "2.2",
+      "q": "Quina grafia és correcta?",
+      "options": [
+        "qüestió",
+        "questió",
+        "qüestiò"
+      ],
+      "feedback": "La dièresi indica la pronunciació de la u en qüe; l'accent és agut en la o tancada final."
+    },
+    {
+      "id": "U2-V31-2-02",
+      "ref": "2.2",
+      "q": "Quina grafia és correcta?",
+      "options": [
+        "veïna",
+        "veina",
+        "véina"
+      ],
+      "feedback": "La dièresi indica hiat entre e i i; la paraula plana acabada en vocal no necessita accent."
+    },
+    {
+      "id": "U2-V31-2-03",
+      "ref": "2.2",
+      "q": "Quina grafia és correcta?",
+      "options": [
+        "país",
+        "païs",
+        "pais"
+      ],
+      "feedback": "La i tònica porta accent perquè és aguda acabada en -ís; l'accent ja indica el hiat."
+    },
+    {
+      "id": "U2-V31-2-04",
+      "ref": "2.2",
+      "q": "Completa: Ahir ___ molta faena.",
+      "options": [
+        "férem",
+        "ferem",
+        "fèrem"
+      ],
+      "feedback": "Férem és plana acabada en consonant distinta de les terminacions sense accent i té e tancada."
+    },
+    {
+      "id": "U2-V31-2-05",
+      "ref": "2.2",
+      "q": "Quina forma és correcta?",
+      "options": [
+        "la història",
+        "l'història",
+        "la'història"
+      ],
+      "feedback": "L'article femení no s'apostrofa davant de i àtona, encara que vaja precedida de h muda."
+    },
+    {
+      "id": "U2-V31-2-06",
+      "ref": "2.2",
+      "q": "Quina forma és correcta?",
+      "options": [
+        "d'Ontinyent",
+        "de Ontinyent",
+        "d Ontinyent"
+      ],
+      "feedback": "La preposició de s'apostrofa davant de vocal."
+    },
+    {
+      "id": "U2-V31-2-07",
+      "ref": "2.2",
+      "q": "Quina forma és correcta?",
+      "options": [
+        "porta-me'l",
+        "porta me'l",
+        "porta-mel"
+      ],
+      "feedback": "Els pronoms febles posposats s'uneixen al verb amb guionets o apòstrofs segons la combinació."
+    },
+    {
+      "id": "U2-V31-2-08",
+      "ref": "2.2",
+      "q": "Completa: Ella ___ la resposta.",
+      "options": [
+        "sap",
+        "sàp",
+        "sáp"
+      ],
+      "feedback": "Els monosíl·labs no s'accentuen llevat dels diacrítics establits."
+    },
+    {
+      "id": "U2-V31-2-09",
+      "ref": "2.2",
+      "q": "Completa: No ___ si vindrà.",
+      "options": [
+        "sé",
+        "se",
+        "sè"
+      ],
+      "feedback": "Sé és una forma del verb saber i porta accent diacrític."
+    },
+    {
+      "id": "U2-V31-2-10",
+      "ref": "2.2",
+      "q": "Quina grafia és correcta?",
+      "options": [
+        "pingüí",
+        "pinguí",
+        "pingüì"
+      ],
+      "feedback": "La dièresi fa sonar la u i l'accent marca la i tònica final."
+    },
+    {
+      "id": "U2-V31-3-01",
+      "ref": "2.3",
+      "q": "Quin tema és més precís per a un text sobre l'excés de notificacions?",
+      "options": [
+        "L'impacte de les notificacions en l'atenció",
+        "La tecnologia",
+        "El text és molt bo"
+      ],
+      "feedback": "El tema concreta la idea central sense valorar el text."
+    },
+    {
+      "id": "U2-V31-3-02",
+      "ref": "2.3",
+      "q": "Quina frase és pròpia d'un resum objectiu?",
+      "options": [
+        "El text defensa que cal contrastar les fonts.",
+        "Jo crec que l'autor té raó.",
+        "M'ha agradat molt el text."
+      ],
+      "feedback": "El resum presenta les idees del text, no l'opinió del lector."
+    },
+    {
+      "id": "U2-V31-3-03",
+      "ref": "2.3",
+      "q": "Si la tesi es presenta al final després dels arguments, l'estructura és…",
+      "options": [
+        "Inductiva",
+        "Deductiva",
+        "Necessàriament circular"
+      ],
+      "feedback": "La conclusió general deriva dels arguments previs."
+    },
+    {
+      "id": "U2-V31-3-04",
+      "ref": "2.3",
+      "q": "Si la tesi inicial es desenvolupa amb arguments, l'estructura és…",
+      "options": [
+        "Deductiva",
+        "Inductiva",
+        "Exclusivament narrativa"
+      ],
+      "feedback": "La tesi precedeix el desenvolupament argumentatiu."
+    },
+    {
+      "id": "U2-V31-3-05",
+      "ref": "2.3",
+      "q": "Què convé fer amb els exemples secundaris en un resum?",
+      "options": [
+        "Seleccionar només els imprescindibles",
+        "Copiar-los tots",
+        "Substituir-los per opinions"
+      ],
+      "feedback": "La síntesi prioritza les idees essencials."
+    },
+    {
+      "id": "U2-V31-4-01",
+      "ref": "2.4",
+      "q": "Quin recurs visual combina paraules i dibuix?",
+      "options": [
+        "Cal·ligrama",
+        "Aforisme",
+        "Sonet obligatòriament"
+      ],
+      "feedback": "La disposició del text forma una figura relacionada amb el contingut."
+    },
+    {
+      "id": "U2-V31-4-02",
+      "ref": "2.4",
+      "q": "Què significa exili literari?",
+      "options": [
+        "Producció i trajectòria d'escriptors desplaçats fora del país",
+        "Una escola de mètrica",
+        "Una tècnica de puntuació"
+      ],
+      "feedback": "L'exili condiciona les xarxes culturals i les possibilitats de publicació."
+    },
+    {
+      "id": "U2-V31-4-03",
+      "ref": "2.4",
+      "q": "Què implica censura editorial?",
+      "options": [
+        "Control o restricció de la publicació de continguts",
+        "Correcció de totes les errades",
+        "Traducció automàtica"
+      ],
+      "feedback": "La censura limita la llibertat de publicació."
+    },
+    {
+      "id": "U2-V31-4-04",
+      "ref": "2.4",
+      "q": "Quina actitud caracteritza moltes avantguardes?",
+      "options": [
+        "Experimentar amb formes noves",
+        "Repetir sempre les formes tradicionals",
+        "Rebutjar qualsevol canvi artístic"
+      ],
+      "feedback": "La innovació formal és una característica central."
+    },
+    {
+      "id": "U2-V31-4-05",
+      "ref": "2.4",
+      "q": "Per què és útil conéixer el context de postguerra?",
+      "options": [
+        "Per interpretar les condicions de producció de l'obra",
+        "Per substituir la lectura",
+        "Per deduir automàticament totes les intencions"
+      ],
+      "feedback": "El context ajuda a interpretar sense substituir l'anàlisi textual."
+    },
+    {
+      "id": "U2-V31-5-01",
+      "ref": "2.5",
+      "q": "Reformula «La reunió s'ajorna» sense canviar el sentit.",
+      "options": [
+        "La reunió es farà més endavant.",
+        "La reunió s'ha cancel·lat definitivament.",
+        "La reunió ja ha acabat."
+      ],
+      "feedback": "Ajornar significa traslladar a un moment posterior."
+    },
+    {
+      "id": "U2-V31-5-02",
+      "ref": "2.5",
+      "q": "Quina és una mediació adequada per a un lector no especialista?",
+      "options": [
+        "Explicar els termes tècnics imprescindibles",
+        "Eliminar totes les dades",
+        "Afegir tecnicismes innecessaris"
+      ],
+      "feedback": "La mediació adapta el missatge mantenint la informació essencial."
+    },
+    {
+      "id": "U2-V31-5-03",
+      "ref": "2.5",
+      "q": "Quina acció evita una paràfrasi incorrecta?",
+      "options": [
+        "Comprovar que es conserva el sentit original",
+        "Canviar tots els fets",
+        "Afegir conclusions alienes"
+      ],
+      "feedback": "La reformulació no ha d'alterar el contingut."
+    },
+    {
+      "id": "U2-V31-5-04",
+      "ref": "2.5",
+      "q": "Si dues fonts coincideixen en una idea, com la sintetitzem?",
+      "options": [
+        "Integrant-la una sola vegada",
+        "Duplicant-la literalment",
+        "Eliminant-la per ser repetida"
+      ],
+      "feedback": "La síntesi integra coincidències sense redundància."
+    },
+    {
+      "id": "U2-V31-5-05",
+      "ref": "2.5",
+      "q": "Què cal fer si dues fonts discrepen?",
+      "options": [
+        "Expressar la discrepància amb precisió",
+        "Inventar un acord",
+        "Ocultar sempre una de les fonts"
+      ],
+      "feedback": "La mediació fidel conserva les diferències rellevants."
+    },
+    {
+      "id": "U2-V32-001",
+      "ref": "2.1",
+      "q": "Què és el superstrat?",
+      "options": [
+        "La influència d’una llengua arribada posteriorment sobre la que es manté",
+        "La llengua original abans de la substitució",
+        "Una norma ortogràfica"
+      ],
+      "feedback": "El superstrat deixa empremtes en una llengua que continua usant-se."
+    },
+    {
+      "id": "U2-V32-002",
+      "ref": "2.1",
+      "q": "Per què el català i l’occità comparteixen molts trets?",
+      "options": [
+        "Per l’origen romànic i la proximitat històrica",
+        "Perquè deriven del grec modern",
+        "Perquè són registres de l’anglés"
+      ],
+      "feedback": "L’origen llatí i el contacte històric expliquen moltes semblances."
+    },
+    {
+      "id": "U2-V32-003",
+      "ref": "2.2",
+      "q": "Quina grafia correspon al plural de país?",
+      "options": [
+        "països",
+        "paisos",
+        "paísos"
+      ],
+      "feedback": "La dièresi marca el hiat a-ï; la paraula plana acabada en -os no necessita accent."
+    },
+    {
+      "id": "U2-V32-004",
+      "ref": "2.2",
+      "q": "Quina forma és correcta?",
+      "options": [
+        "l’avi",
+        "el avi",
+        "la avi"
+      ],
+      "feedback": "L’article masculí s’apostrofa davant de vocal."
+    },
+    {
+      "id": "U2-V32-005",
+      "ref": "2.2",
+      "q": "Quina forma és correcta?",
+      "options": [
+        "la universitat",
+        "l’universitat",
+        "la huniversitat"
+      ],
+      "feedback": "L’article femení no s’apostrofa davant de u àtona."
+    },
+    {
+      "id": "U2-V32-006",
+      "ref": "2.2",
+      "q": "Quina paraula és aguda?",
+      "options": [
+        "camí",
+        "casa",
+        "música"
+      ],
+      "feedback": "La síl·laba tònica de camí és l’última."
+    },
+    {
+      "id": "U2-V32-007",
+      "ref": "2.2",
+      "q": "Quina paraula és esdrúixola?",
+      "options": [
+        "màquina",
+        "paper",
+        "finestra"
+      ],
+      "feedback": "La síl·laba tònica és l’antepenúltima; totes les esdrúixoles s’accentuen."
+    },
+    {
+      "id": "U2-V32-008",
+      "ref": "2.3",
+      "q": "Quin tema és més precís per a un text sobre el cost del lloguer juvenil?",
+      "options": [
+        "Les dificultats d’accés a l’habitatge entre els joves",
+        "La societat",
+        "Un text amb tres paràgrafs"
+      ],
+      "feedback": "El tema ha de delimitar el nucli semàntic, no només l’àmbit general."
+    },
+    {
+      "id": "U2-V32-009",
+      "ref": "2.3",
+      "q": "Què cal evitar en un resum objectiu?",
+      "options": [
+        "Afegir valoracions personals",
+        "Reformular idees",
+        "Eliminar exemples secundaris"
+      ],
+      "feedback": "Un resum reprodueix les idees essencials sense opinions pròpies."
+    },
+    {
+      "id": "U2-V32-010",
+      "ref": "2.4",
+      "q": "Quin tret s’associa a les avantguardes literàries?",
+      "options": [
+        "Experimentació amb formes i llenguatge",
+        "Rebuig de tota innovació",
+        "Ús exclusiu de la crònica medieval"
+      ],
+      "feedback": "Les avantguardes qüestionen convencions artístiques i exploren recursos nous."
+    },
+    {
+      "id": "U2-V32-011",
+      "ref": "2.4",
+      "q": "Quina conseqüència cultural tingué l’exili republicà?",
+      "options": [
+        "Dispersió d’autors i continuïtat de la producció fora del país",
+        "Fi de tota literatura en català",
+        "Desaparició de la censura franquista"
+      ],
+      "feedback": "L’exili alterà les xarxes culturals, però no impedí tota creació."
+    },
+    {
+      "id": "U2-V32-012",
+      "ref": "2.5",
+      "q": "Què faries per explicar un tecnicisme a un públic no especialitzat?",
+      "options": [
+        "Definir-lo amb paraules accessibles i un exemple",
+        "Repetir-lo sense explicació",
+        "Canviar-lo per una paraula sense relació"
+      ],
+      "feedback": "La mediació adapta el contingut a les necessitats del destinatari."
+    }
+  ],
+  "3": [
+    {
+      "id": "U3-V30-001",
+      "ref": "3.1",
+      "q": "Quina varietat correspon a la procedència geogràfica?",
+      "options": [
+        "Diatòpica",
+        "Diastràtica",
+        "Diafàsica"
+      ],
+      "feedback": "La variació diatòpica depén de l'espai geogràfic."
+    },
+    {
+      "id": "U3-V30-002",
+      "ref": "3.1",
+      "q": "Quina variació depén del context comunicatiu?",
+      "options": [
+        "Diafàsica",
+        "Diacrònica",
+        "Diatòpica"
+      ],
+      "feedback": "La variació diafàsica correspon als registres."
+    },
+    {
+      "id": "U3-V30-003",
+      "ref": "3.1",
+      "q": "Quin bloc inclou el valencià?",
+      "options": [
+        "Occidental",
+        "Oriental",
+        "Balear"
+      ],
+      "feedback": "El valencià forma part del bloc occidental."
+    },
+    {
+      "id": "U3-V30-004",
+      "ref": "3.1",
+      "q": "Quina varietat suggereix la combinació hui, creïlles i este?",
+      "options": [
+        "Valencià",
+        "Català central",
+        "Rossellonés"
+      ],
+      "feedback": "La combinació de trets lèxics i morfològics és indicativa del valencià, no un tret aïllat."
+    },
+    {
+      "id": "U3-V30-005",
+      "ref": "3.1",
+      "q": "Què és un prejudici lingüístic?",
+      "options": [
+        "Valoració infundada d'una llengua o varietat",
+        "Descripció de les variants",
+        "Anàlisi fonètica"
+      ],
+      "feedback": "Un prejudici atribueix un valor inferior o superior sense fonament lingüístic."
+    },
+    {
+      "id": "U3-V30-006",
+      "ref": "3.2",
+      "q": "Què diferencia una consonant sonora d'una sorda?",
+      "options": [
+        "La vibració de les cordes vocals",
+        "El nombre de lletres",
+        "La presència d'accent"
+      ],
+      "feedback": "La sonoritat es relaciona amb la vibració de les cordes vocals."
+    },
+    {
+      "id": "U3-V30-007",
+      "ref": "3.2",
+      "q": "Quina consonant inicial és nasal?",
+      "options": [
+        "m de mà",
+        "p de pa",
+        "f de foc"
+      ],
+      "feedback": "En les nasals l'aire ix també per la cavitat nasal."
+    },
+    {
+      "id": "U3-V30-008",
+      "ref": "3.2",
+      "q": "Quina consonant inicial és oclusiva?",
+      "options": [
+        "p de pa",
+        "s de sal",
+        "f de foc"
+      ],
+      "feedback": "L'oclusiva implica tancament temporal del pas de l'aire."
+    },
+    {
+      "id": "U3-V30-009",
+      "ref": "3.2",
+      "q": "Quina consonant inicial és fricativa?",
+      "options": [
+        "f de foc",
+        "m de mà",
+        "t de terra"
+      ],
+      "feedback": "La fricció es produeix per un pas estret de l'aire."
+    },
+    {
+      "id": "U3-V30-010",
+      "ref": "3.2",
+      "q": "Què és l'assimilació fonètica?",
+      "options": [
+        "Un so adopta algun tret d'un so veí",
+        "Una vocal rep accent gràfic",
+        "Una paraula canvia de significat"
+      ],
+      "feedback": "L'assimilació és una adaptació articulatòria per contacte."
+    },
+    {
+      "id": "U3-V30-011",
+      "ref": "3.2",
+      "q": "Què és l'ensordiment?",
+      "options": [
+        "Una consonant sonora es realitza sorda",
+        "Una vocal esdevé tònica",
+        "Una nasal esdevé vocal"
+      ],
+      "feedback": "L'ensordiment és la pèrdua de sonoritat."
+    },
+    {
+      "id": "U3-V30-012",
+      "ref": "3.3",
+      "q": "Què és la coherència textual?",
+      "options": [
+        "La unitat de sentit del text",
+        "L'ús obligatori de rima",
+        "La correcció de cada accent"
+      ],
+      "feedback": "La coherència exigeix relacions de sentit entre les idees."
+    },
+    {
+      "id": "U3-V30-013",
+      "ref": "3.3",
+      "q": "Què és el rema?",
+      "options": [
+        "La informació nova aportada sobre el tema",
+        "El títol del llibre",
+        "Una errada ortogràfica"
+      ],
+      "feedback": "El rema aporta informació nova en la progressió informativa."
+    },
+    {
+      "id": "U3-V30-014",
+      "ref": "3.3",
+      "q": "Quina progressió manté el mateix tema en diverses oracions?",
+      "options": [
+        "Tema constant",
+        "Progressió lineal",
+        "Temes derivats"
+      ],
+      "feedback": "En el tema constant, diferents remes aporten informació sobre un mateix tema."
+    },
+    {
+      "id": "U3-V30-015",
+      "ref": "3.3",
+      "q": "Què és una inferència?",
+      "options": [
+        "Informació deduïda a partir d'indicis",
+        "Informació literal copiada",
+        "Una falta de concordança"
+      ],
+      "feedback": "La inferència permet extraure informació implícita."
+    },
+    {
+      "id": "U3-V30-016",
+      "ref": "3.4",
+      "q": "Qui narra La plaça del Diamant?",
+      "options": [
+        "Natàlia",
+        "Quimet",
+        "Un narrador omniscient extern"
+      ],
+      "feedback": "La protagonista narra la seua experiència en primera persona."
+    },
+    {
+      "id": "U3-V30-017",
+      "ref": "3.4",
+      "q": "Què representa el canvi de nom a Colometa?",
+      "options": [
+        "Una imposició que afecta la identitat",
+        "Un canvi legal obligatori",
+        "La desaparició de Quimet"
+      ],
+      "feedback": "El canvi de nom permet interpretar la relació de poder i la pèrdua d'identitat."
+    },
+    {
+      "id": "U3-V30-018",
+      "ref": "3.4",
+      "q": "Quin context històric travessa la novel·la?",
+      "options": [
+        "República, Guerra Civil i postguerra",
+        "Guerra de Successió",
+        "Segle XV"
+      ],
+      "feedback": "L'acció reflecteix la transformació de la vida quotidiana durant aquests períodes."
+    },
+    {
+      "id": "U3-V30-019",
+      "ref": "3.4",
+      "q": "Quin element simbolitza especialment la càrrega domèstica i l'opressió?",
+      "options": [
+        "Els coloms",
+        "Un tren",
+        "Una biblioteca"
+      ],
+      "feedback": "Els coloms envaeixen l'espai domèstic i es relacionen amb la subordinació de Natàlia."
+    },
+    {
+      "id": "U3-V30-020",
+      "ref": "3.5",
+      "q": "Què és una tesi argumentativa?",
+      "options": [
+        "La posició que es defensa",
+        "Un exemple sense relació",
+        "Una cita sempre literal"
+      ],
+      "feedback": "La tesi és la idea que els arguments tracten de justificar."
+    },
+    {
+      "id": "U3-V30-021",
+      "ref": "3.5",
+      "q": "Què és un contraargument?",
+      "options": [
+        "Una objecció a una tesi o argument",
+        "Una repetició del títol",
+        "Un sinònim de conclusió"
+      ],
+      "feedback": "El contraargument planteja una objecció que cal considerar i respondre."
+    },
+    {
+      "id": "U3-V30-022",
+      "ref": "3.5",
+      "q": "Quin connector introdueix una objecció o contrast?",
+      "options": [
+        "Tanmateix",
+        "Per tant",
+        "A més"
+      ],
+      "feedback": "Tanmateix marca oposició o contrast amb la idea anterior."
+    },
+    {
+      "id": "U3-V31-1-01",
+      "ref": "3.1",
+      "q": "Quina variació depén del grup social?",
+      "options": [
+        "Diastràtica",
+        "Diatòpica",
+        "Diacrònica"
+      ],
+      "feedback": "La variació diastràtica es relaciona amb factors socials."
+    },
+    {
+      "id": "U3-V31-1-02",
+      "ref": "3.1",
+      "q": "Quina variació estudia els canvis històrics?",
+      "options": [
+        "Diacrònica",
+        "Diafàsica",
+        "Diatòpica"
+      ],
+      "feedback": "La diacronia considera l'evolució temporal."
+    },
+    {
+      "id": "U3-V31-1-03",
+      "ref": "3.1",
+      "q": "Quin tret suggereix el balear en un text amb altres indicis concordants?",
+      "options": [
+        "Article salat es/sa",
+        "Demostratiu este",
+        "Ús de hui i creïlles"
+      ],
+      "feedback": "L'article salat és característic de moltes varietats balears, però no n'és exclusiu."
+    },
+    {
+      "id": "U3-V31-1-04",
+      "ref": "3.1",
+      "q": "Per què no basta trobar la forma «cante» per identificar un dialecte?",
+      "options": [
+        "Cal valorar més trets i el context",
+        "Perquè cap verb aporta informació",
+        "Perquè tots els dialectes són idèntics"
+      ],
+      "feedback": "Un conjunt de trets és més fiable que una forma aïllada."
+    },
+    {
+      "id": "U3-V31-1-05",
+      "ref": "3.1",
+      "q": "Quina afirmació és correcta?",
+      "options": [
+        "Les varietats dialectals tenen sistemes propis",
+        "Només l'estàndard té gramàtica",
+        "Els dialectes són errades"
+      ],
+      "feedback": "Totes les varietats naturals tenen estructura lingüística."
+    },
+    {
+      "id": "U3-V31-2-01",
+      "ref": "3.2",
+      "q": "Quina grafia representa una essa sonora en «casa»?",
+      "options": [
+        "s intervocàlica",
+        "c inicial",
+        "a final"
+      ],
+      "feedback": "En la pronunciació general valenciana, la s simple entre vocals de casa és sonora."
+    },
+    {
+      "id": "U3-V31-2-02",
+      "ref": "3.2",
+      "q": "Quina grafia representa una essa sorda en «passa»?",
+      "options": [
+        "ss",
+        "p",
+        "a"
+      ],
+      "feedback": "La doble essa intervocàlica representa una essa sorda."
+    },
+    {
+      "id": "U3-V31-2-03",
+      "ref": "3.2",
+      "q": "Quina consonant és lateral palatal en «lluna»?",
+      "options": [
+        "ll",
+        "n",
+        "l final"
+      ],
+      "feedback": "La grafia ll representa la lateral palatal en la pronunciació no ieista."
+    },
+    {
+      "id": "U3-V31-2-04",
+      "ref": "3.2",
+      "q": "Quina consonant és nasal palatal en «any»?",
+      "options": [
+        "ny",
+        "n dental",
+        "y vocàlica"
+      ],
+      "feedback": "Ny representa una consonant nasal palatal."
+    },
+    {
+      "id": "U3-V31-2-05",
+      "ref": "3.2",
+      "q": "Quin procés ocorre habitualment en la consonant final de «verd» dita aïlladament?",
+      "options": [
+        "Ensordiment",
+        "Diftongació",
+        "Apostrofació"
+      ],
+      "feedback": "Les oclusives sonores finals es realitzen sordes en aquest context."
+    },
+    {
+      "id": "U3-V31-2-06",
+      "ref": "3.2",
+      "q": "Què pot passar amb la s final de «els amics»?",
+      "options": [
+        "Sonoritzar-se davant de vocal",
+        "Convertir-se en vocal tònica",
+        "Desaparéixer obligatòriament"
+      ],
+      "feedback": "En l'enllaç habitual, una essa final es pot realitzar sonora davant de vocal."
+    },
+    {
+      "id": "U3-V31-2-07",
+      "ref": "3.2",
+      "q": "Quina parella contrasta per sonoritat inicial?",
+      "options": [
+        "p / b",
+        "m / n",
+        "a / o"
+      ],
+      "feedback": "Les oclusives p i b es diferencien per la sonoritat. "
+    },
+    {
+      "id": "U3-V31-3-01",
+      "ref": "3.3",
+      "q": "Quin connector introdueix conseqüència?",
+      "options": [
+        "Per això",
+        "Tanmateix",
+        "En canvi"
+      ],
+      "feedback": "Per això vincula una conseqüència amb una causa anterior."
+    },
+    {
+      "id": "U3-V31-3-02",
+      "ref": "3.3",
+      "q": "Quin connector introdueix un exemple?",
+      "options": [
+        "Per exemple",
+        "No obstant això",
+        "En conclusió"
+      ],
+      "feedback": "La funció exemplificadora concreta una idea general."
+    },
+    {
+      "id": "U3-V31-3-03",
+      "ref": "3.3",
+      "q": "Quina seqüència presenta una ruptura de coherència?",
+      "options": [
+        "Parlem de lectura i, sense transició, enumerem planetes.",
+        "Presentem una tesi i després una prova.",
+        "Expliquem un concepte i posem un exemple."
+      ],
+      "feedback": "La ruptura temàtica sense connexió dificulta la unitat de sentit."
+    },
+    {
+      "id": "U3-V31-3-04",
+      "ref": "3.3",
+      "q": "Què és una contradicció interna?",
+      "options": [
+        "Afirmar i negar el mateix en el mateix sentit",
+        "Presentar dues opinions atribuïdes a persones distintes",
+        "Introduir un contraargument"
+      ],
+      "feedback": "La contradicció no resolta debilita la coherència."
+    },
+    {
+      "id": "U3-V31-3-05",
+      "ref": "3.3",
+      "q": "En una progressió lineal, què ocorre?",
+      "options": [
+        "La informació nova passa a ser tema posterior",
+        "Cada oració repeteix el mateix remat",
+        "No hi ha relació entre oracions"
+      ],
+      "feedback": "El rema d'una oració alimenta el tema següent."
+    },
+    {
+      "id": "U3-V31-4-01",
+      "ref": "3.4",
+      "q": "Quina funció té la primera persona de Natàlia?",
+      "options": [
+        "Presentar els fets des de la seua experiència",
+        "Garantir una visió omniscient",
+        "Eliminar la subjectivitat"
+      ],
+      "feedback": "La perspectiva narrativa limita la informació a la vivència de la protagonista."
+    },
+    {
+      "id": "U3-V31-4-02",
+      "ref": "3.4",
+      "q": "Qui és Antoni en la trajectòria de Natàlia?",
+      "options": [
+        "Un personatge vinculat a la seua recuperació posterior",
+        "El narrador extern",
+        "El pare de Quimet"
+      ],
+      "feedback": "Antoni ofereix una nova possibilitat de vida després de la guerra."
+    },
+    {
+      "id": "U3-V31-4-03",
+      "ref": "3.4",
+      "q": "Quin espai és central en l'obra?",
+      "options": [
+        "El barri de Gràcia de Barcelona",
+        "Una cort medieval",
+        "Una ciutat futurista"
+      ],
+      "feedback": "La vida del barri emmarca gran part de la trajectòria de Natàlia."
+    },
+    {
+      "id": "U3-V31-4-04",
+      "ref": "3.4",
+      "q": "Com es pot justificar una interpretació del simbolisme?",
+      "options": [
+        "Relacionant el símbol amb episodis concrets",
+        "Enumerant símbols sense explicar-los",
+        "Inventant citacions"
+      ],
+      "feedback": "La interpretació necessita evidència narrativa."
+    },
+    {
+      "id": "U3-V31-4-05",
+      "ref": "3.4",
+      "q": "Quina funció té el context de guerra?",
+      "options": [
+        "Condiciona la supervivència quotidiana dels personatges",
+        "És una decoració sense efectes",
+        "Transforma l'obra en un manual militar"
+      ],
+      "feedback": "La guerra incideix en la fam, la pèrdua i la precarietat."
+    },
+    {
+      "id": "U3-V31-5-01",
+      "ref": "3.5",
+      "q": "Què és un argument d'exemple?",
+      "options": [
+        "Un cas concret que il·lustra una afirmació",
+        "Una conclusió sense justificació",
+        "Un atac personal"
+      ],
+      "feedback": "Un exemple ajuda a concretar una raó però no sempre basta per generalitzar."
+    },
+    {
+      "id": "U3-V31-5-02",
+      "ref": "3.5",
+      "q": "Què és una tesi?",
+      "options": [
+        "La posició que es defensa",
+        "Una llista de connectors",
+        "Una citació obligatòria"
+      ],
+      "feedback": "La tesi orienta els arguments."
+    },
+    {
+      "id": "U3-V31-5-03",
+      "ref": "3.5",
+      "q": "Quin connector introdueix una concessió?",
+      "options": [
+        "Encara que",
+        "Per tant",
+        "És a dir"
+      ],
+      "feedback": "La concessió admet una dificultat sense abandonar la tesi."
+    },
+    {
+      "id": "U3-V31-5-04",
+      "ref": "3.5",
+      "q": "Quina afirmació està millor justificada?",
+      "options": [
+        "Cal contrastar fonts perquè una sola font pot contindre errors.",
+        "Cal contrastar fonts perquè sí.",
+        "Tothom ho diu."
+      ],
+      "feedback": "La primera ofereix una raó pertinent."
+    },
+    {
+      "id": "U3-V31-5-05",
+      "ref": "3.5",
+      "q": "Quina funció té una conclusió argumentativa?",
+      "options": [
+        "Recuperar la tesi a la llum dels arguments",
+        "Introduir obligatòriament un tema alié",
+        "Repetir cada frase literalment"
+      ],
+      "feedback": "La conclusió tanca el raonament."
+    },
+    {
+      "id": "U3-V32-001",
+      "ref": "3.1",
+      "q": "Què mostra la coexistència de «hui» i «avui»?",
+      "options": [
+        "Variació geogràfica del lèxic",
+        "Una diferència obligatòria de formalitat",
+        "Una errada en totes dues formes"
+      ],
+      "feedback": "Les variants lèxiques poden caracteritzar zones dialectals sense ser incorrectes."
+    },
+    {
+      "id": "U3-V32-002",
+      "ref": "3.1",
+      "q": "Quina prova reforça una identificació dialectal?",
+      "options": [
+        "Diversos trets independents presents en el text",
+        "El nom de l’autor únicament",
+        "La llargària del text"
+      ],
+      "feedback": "Cal justificar la varietat amb evidències textuals concretes."
+    },
+    {
+      "id": "U3-V32-003",
+      "ref": "3.2",
+      "q": "En «casa», quin so representa habitualment la s intervocàlica?",
+      "options": [
+        "[z] sonor",
+        "[ʃ] palatal",
+        "[t] oclusiu"
+      ],
+      "feedback": "La s simple entre vocals representa habitualment una fricativa alveolar sonora."
+    },
+    {
+      "id": "U3-V32-004",
+      "ref": "3.2",
+      "q": "En «passa», quin so representa ss?",
+      "options": [
+        "[s] sord",
+        "[z] sonor",
+        "[ʒ] sonor"
+      ],
+      "feedback": "El dígraf ss representa una fricativa alveolar sorda entre vocals."
+    },
+    {
+      "id": "U3-V32-005",
+      "ref": "3.2",
+      "q": "Quin dígraf representa una lateral palatal en la pronúncia tradicional?",
+      "options": [
+        "ll",
+        "rr",
+        "ss"
+      ],
+      "feedback": "El dígraf ll representa habitualment [ʎ] en la pronúncia tradicional."
+    },
+    {
+      "id": "U3-V32-006",
+      "ref": "3.3",
+      "q": "Quin connector introdueix una conseqüència?",
+      "options": [
+        "Per tant",
+        "En canvi",
+        "Per exemple"
+      ],
+      "feedback": "Per tant vincula una conclusió amb les premisses anteriors."
+    },
+    {
+      "id": "U3-V32-007",
+      "ref": "3.3",
+      "q": "Què fa incoherent un text argumentatiu?",
+      "options": [
+        "Contradir la tesi sense explicació",
+        "Incloure un exemple pertinent",
+        "Ordenar arguments de menor a major força"
+      ],
+      "feedback": "Les contradiccions no resoltes dificulten la interpretació global."
+    },
+    {
+      "id": "U3-V32-008",
+      "ref": "3.4",
+      "q": "Quina funció té el canvi de Natàlia a Colometa?",
+      "options": [
+        "Expressa una identitat imposada en la relació",
+        "Canvia el lloc de naixement de Natàlia",
+        "Identifica una narradora diferent"
+      ],
+      "feedback": "El sobrenom imposat permet analitzar la relació entre identitat i poder."
+    },
+    {
+      "id": "U3-V32-009",
+      "ref": "3.4",
+      "q": "Quina perspectiva narrativa predomina en La plaça del Diamant?",
+      "options": [
+        "La primera persona de Natàlia",
+        "Un narrador omniscient extern",
+        "Cartes d’un historiador"
+      ],
+      "feedback": "La narració de Natàlia presenta els fets des de la seua experiència."
+    },
+    {
+      "id": "U3-V32-010",
+      "ref": "3.5",
+      "q": "Quina frase formula una tesi discutible?",
+      "options": [
+        "Cal ampliar el transport públic nocturn",
+        "El tren té finestres",
+        "Quina hora és?"
+      ],
+      "feedback": "Una tesi argumentativa expressa una posició que es pot defensar."
+    },
+    {
+      "id": "U3-V32-011",
+      "ref": "3.5",
+      "q": "Què aporta una concessió a un argument?",
+      "options": [
+        "Reconeix una part vàlida de la posició contrària",
+        "Elimina l’obligació de justificar la tesi",
+        "Converteix qualsevol opinió en un fet"
+      ],
+      "feedback": "La concessió permet matisar el debat abans de defensar la pròpia posició."
+    },
+    {
+      "id": "U3-V32-012",
+      "ref": "3.5",
+      "q": "Quina dada reforçaria un argument sobre mobilitat escolar?",
+      "options": [
+        "Un recompte verificable dels desplaçaments",
+        "Un rumor anònim sense dades",
+        "Una afirmació repetida moltes vegades"
+      ],
+      "feedback": "Les dades contrastables permeten valorar la solidesa de l’argument."
+    }
+  ],
+  "4": [
+    {
+      "id": "U4-V30-001",
+      "ref": "4.1",
+      "q": "Què és el registre?",
+      "options": [
+        "La varietat funcional segons la situació",
+        "La llengua materna exclusivament",
+        "El bloc geogràfic"
+      ],
+      "feedback": "El registre s'adapta al context, destinatari i finalitat."
+    },
+    {
+      "id": "U4-V30-002",
+      "ref": "4.1",
+      "q": "Què és la varietat estàndard?",
+      "options": [
+        "Un model compartit per a usos generals",
+        "L'única manera legítima de parlar",
+        "Un dialecte sense variació"
+      ],
+      "feedback": "L'estàndard facilita la comunicació supradialectal sense invalidar altres varietats."
+    },
+    {
+      "id": "U4-V30-003",
+      "ref": "4.1",
+      "q": "Quin factor del registre correspon a la relació entre interlocutors?",
+      "options": [
+        "Tenor",
+        "Camp",
+        "Mode"
+      ],
+      "feedback": "El tenor descriu la relació i els rols dels participants."
+    },
+    {
+      "id": "U4-V30-004",
+      "ref": "4.1",
+      "q": "Quin factor correspon al tema o àmbit de l'activitat?",
+      "options": [
+        "Camp",
+        "Tenor",
+        "Mode"
+      ],
+      "feedback": "El camp és l'àmbit o contingut de la comunicació."
+    },
+    {
+      "id": "U4-V30-005",
+      "ref": "4.2",
+      "q": "Quina categoria expressa habitualment accions, processos o estats?",
+      "options": [
+        "Verb",
+        "Determinant",
+        "Preposició"
+      ],
+      "feedback": "El verb és el nucli del predicat verbal i pot expressar acció, procés o estat."
+    },
+    {
+      "id": "U4-V30-006",
+      "ref": "4.2",
+      "q": "Quina concordança és correcta?",
+      "options": [
+        "Les idees clares",
+        "Les idea clares",
+        "La idees clar"
+      ],
+      "feedback": "El determinant, el substantiu i l'adjectiu concorden en gènere i nombre."
+    },
+    {
+      "id": "U4-V30-007",
+      "ref": "4.2",
+      "q": "Quin és el subjecte de «Arribaren els alumnes»?",
+      "options": [
+        "Els alumnes",
+        "Arribaren",
+        "No té subjecte"
+      ],
+      "feedback": "El subjecte concorda en nombre i persona amb el verb, encara que aparega darrere."
+    },
+    {
+      "id": "U4-V30-008",
+      "ref": "4.2",
+      "q": "Quina funció fa «el llibre» en «Llegim el llibre»?",
+      "options": [
+        "Complement directe",
+        "Subjecte",
+        "Complement indirecte"
+      ],
+      "feedback": "El llibre és allò que llegim; es pot substituir per el: el llegim."
+    },
+    {
+      "id": "U4-V30-009",
+      "ref": "4.2",
+      "q": "Quina funció fa «a Maria» en «Donem un llibre a Maria»?",
+      "options": [
+        "Complement indirecte",
+        "Subjecte",
+        "Complement directe"
+      ],
+      "feedback": "Designa la destinatària i es pot substituir per li."
+    },
+    {
+      "id": "U4-V30-010",
+      "ref": "4.2",
+      "q": "Quin pronom substitueix «el llibre» en «Llegim el llibre»?",
+      "options": [
+        "el",
+        "li",
+        "hi"
+      ],
+      "feedback": "El complement directe masculí singular determinat es pot substituir per el."
+    },
+    {
+      "id": "U4-V30-011",
+      "ref": "4.3",
+      "q": "Què és l'adequació textual?",
+      "options": [
+        "Adaptació a la situació comunicativa",
+        "Repetició de tots els arguments",
+        "Nombre de paràgrafs"
+      ],
+      "feedback": "L'adequació vincula el text amb el destinatari, la finalitat i el registre."
+    },
+    {
+      "id": "U4-V30-012",
+      "ref": "4.3",
+      "q": "Quina salutació és més adequada en una sol·licitud formal?",
+      "options": [
+        "Benvolguda directora,",
+        "Ei, què passa?",
+        "Hola, tia!"
+      ],
+      "feedback": "La primera respecta el registre formal de la situació."
+    },
+    {
+      "id": "U4-V30-013",
+      "ref": "4.3",
+      "q": "Quina funció predomina en una instrucció dirigida al receptor?",
+      "options": [
+        "Conativa",
+        "Poètica",
+        "Metalingüística"
+      ],
+      "feedback": "La funció conativa busca influir en el comportament del receptor."
+    },
+    {
+      "id": "U4-V30-014",
+      "ref": "4.4",
+      "q": "Quin gènere representa Diccionari per a ociosos?",
+      "options": [
+        "Assaig",
+        "Novel·la històrica",
+        "Teatre"
+      ],
+      "feedback": "És un conjunt d'entrades assagístiques de reflexió crítica."
+    },
+    {
+      "id": "U4-V30-015",
+      "ref": "4.4",
+      "q": "Què és un aforisme?",
+      "options": [
+        "Una formulació breu i sentenciosa",
+        "Un capítol narratiu extens",
+        "Un vers necessàriament rimat"
+      ],
+      "feedback": "L'aforisme concentra una reflexió en una expressió breu."
+    },
+    {
+      "id": "U4-V30-016",
+      "ref": "4.4",
+      "q": "Quin recurs és característic de Fuster?",
+      "options": [
+        "Ironia",
+        "Descripció èpica exclusivament",
+        "Narració omniscient obligatòria"
+      ],
+      "feedback": "La ironia contribueix a qüestionar les idees acceptades."
+    },
+    {
+      "id": "U4-V30-017",
+      "ref": "4.4",
+      "q": "Què implica l'escepticisme en l'assaig fusterià?",
+      "options": [
+        "Sotmetre les certeses a examen crític",
+        "Rebutjar qualsevol prova",
+        "Acceptar totes les opinions"
+      ],
+      "feedback": "El dubte crític examina les afirmacions i les seues justificacions."
+    },
+    {
+      "id": "U4-V30-018",
+      "ref": "4.5",
+      "q": "Quina fal·làcia ataca la persona en lloc de l'argument?",
+      "options": [
+        "Ad hominem",
+        "Generalització precipitada",
+        "Fals dilema"
+      ],
+      "feedback": "L'atac personal no refuta el contingut de l'argument."
+    },
+    {
+      "id": "U4-V30-019",
+      "ref": "4.5",
+      "q": "Quina fal·làcia presenta només dues opcions quan n'hi ha més?",
+      "options": [
+        "Fals dilema",
+        "Ad hominem",
+        "Apel·lació a la tradició"
+      ],
+      "feedback": "El fals dilema redueix artificialment les alternatives."
+    },
+    {
+      "id": "U4-V30-020",
+      "ref": "4.5",
+      "q": "Què és el biaix de confirmació?",
+      "options": [
+        "Preferir informació que reforça creences prèvies",
+        "Verificar fonts contradictòries",
+        "Canviar d'opinió davant de proves"
+      ],
+      "feedback": "El biaix de confirmació afavoreix les dades compatibles amb les expectatives pròpies."
+    },
+    {
+      "id": "U4-V30-021",
+      "ref": "4.5",
+      "q": "Quina pràctica millora la verificació d'una afirmació?",
+      "options": [
+        "Contrastar fonts independents i proves",
+        "Compartir-la perquè és popular",
+        "Acceptar-la perquè confirma la tesi"
+      ],
+      "feedback": "La verificació exigeix contrastar l'origen i la qualitat de les proves."
+    },
+    {
+      "id": "U4-V30-022",
+      "ref": "4.5",
+      "q": "Què fa una bona contraargumentació?",
+      "options": [
+        "Respon raonadament a una objecció",
+        "Ignora les opinions contràries",
+        "Insulta qui discrepa"
+      ],
+      "feedback": "La contraargumentació considera l'objecció i la respon amb raons."
+    },
+    {
+      "id": "U4-V31-1-01",
+      "ref": "4.1",
+      "q": "Quin factor del registre correspon al canal?",
+      "options": [
+        "Mode",
+        "Camp",
+        "Tenor"
+      ],
+      "feedback": "El mode considera, entre altres aspectes, el canal oral o escrit."
+    },
+    {
+      "id": "U4-V31-1-02",
+      "ref": "4.1",
+      "q": "Quin registre és apropiat per a un informe acadèmic?",
+      "options": [
+        "Formal i precís",
+        "Col·loquial amb bromes constants",
+        "Familiar necessàriament"
+      ],
+      "feedback": "El registre s'ajusta a la finalitat i al destinatari."
+    },
+    {
+      "id": "U4-V31-1-03",
+      "ref": "4.1",
+      "q": "Pot un text formal contindre formes valencianes?",
+      "options": [
+        "Sí, si són normatives i adequades",
+        "No, mai",
+        "Només si és oral"
+      ],
+      "feedback": "L'estàndard admet variants territorials normatives."
+    },
+    {
+      "id": "U4-V31-1-04",
+      "ref": "4.1",
+      "q": "Quin registre suggereix una conversa espontània entre amics?",
+      "options": [
+        "Col·loquial",
+        "Jurídic",
+        "Científic obligatòriament"
+      ],
+      "feedback": "La proximitat i espontaneïtat afavoreixen un registre col·loquial."
+    },
+    {
+      "id": "U4-V31-1-05",
+      "ref": "4.1",
+      "q": "Què distingeix varietat geogràfica i registre?",
+      "options": [
+        "Procedència i situació comunicativa, respectivament",
+        "Són sempre sinònims",
+        "Una és correcta i l'altra incorrecta"
+      ],
+      "feedback": "La variació diatòpica i diafàsica responen a factors diferents."
+    },
+    {
+      "id": "U4-V31-2-01",
+      "ref": "4.2",
+      "q": "Quina funció fa «molt cansada» en «Maria està molt cansada»?",
+      "options": [
+        "Atribut",
+        "Complement directe",
+        "Subjecte"
+      ],
+      "feedback": "Amb el verb copulatiu estar, el constituent atribueix un estat al subjecte."
+    },
+    {
+      "id": "U4-V31-2-02",
+      "ref": "4.2",
+      "q": "Quina funció fa «a la biblioteca» en «Estudiem a la biblioteca»?",
+      "options": [
+        "Complement circumstancial de lloc",
+        "Subjecte",
+        "Complement directe"
+      ],
+      "feedback": "Indica el lloc de l'acció."
+    },
+    {
+      "id": "U4-V31-2-03",
+      "ref": "4.2",
+      "q": "Quina funció fa «de la proposta» en «Parlem de la proposta»?",
+      "options": [
+        "Complement de règim verbal",
+        "Complement directe",
+        "Atribut"
+      ],
+      "feedback": "Parlar de selecciona un complement introduït per de."
+    },
+    {
+      "id": "U4-V31-2-04",
+      "ref": "4.2",
+      "q": "Quin és el nucli del sintagma «els llibres nous»?",
+      "options": [
+        "llibres",
+        "els",
+        "nous"
+      ],
+      "feedback": "El substantiu determina el nucli del sintagma nominal."
+    },
+    {
+      "id": "U4-V31-2-05",
+      "ref": "4.2",
+      "q": "Quina concordança és correcta?",
+      "options": [
+        "Una decisió difícil",
+        "Una decisions difícils",
+        "Un decisió difícil"
+      ],
+      "feedback": "El determinant i l'adjectiu concorden amb el substantiu."
+    },
+    {
+      "id": "U4-V31-2-06",
+      "ref": "4.2",
+      "q": "Quin subjecte té «Plou molt»?",
+      "options": [
+        "No té subjecte gramatical",
+        "molt",
+        "la pluja el·líptica obligatòria"
+      ],
+      "feedback": "Els verbs meteorològics són impersonals en aquest ús."
+    },
+    {
+      "id": "U4-V31-2-07",
+      "ref": "4.2",
+      "q": "Quin pronom substitueix «a Maria» en «Done el llibre a Maria»?",
+      "options": [
+        "li",
+        "el",
+        "ho"
+      ],
+      "feedback": "Li substitueix el complement indirecte singular."
+    },
+    {
+      "id": "U4-V31-2-08",
+      "ref": "4.2",
+      "q": "Quin pronom substitueix «això» en «Entenc això»?",
+      "options": [
+        "ho",
+        "li",
+        "en"
+      ],
+      "feedback": "Ho substitueix el complement directe neutre."
+    },
+    {
+      "id": "U4-V31-3-01",
+      "ref": "4.3",
+      "q": "Quina formulació és adequada en una sol·licitud formal?",
+      "options": [
+        "Sol·licite que es revise la incidència.",
+        "Arregleu-ho ja, va!",
+        "Ei, feu-me cas!"
+      ],
+      "feedback": "La primera usa un registre formal i una petició precisa."
+    },
+    {
+      "id": "U4-V31-3-02",
+      "ref": "4.3",
+      "q": "Què cal adaptar en un text divulgatiu?",
+      "options": [
+        "El grau de tecnicisme al destinatari",
+        "Els fets segons les preferències",
+        "La veracitat de les dades"
+      ],
+      "feedback": "L'adequació no implica modificar els fets."
+    },
+    {
+      "id": "U4-V31-3-03",
+      "ref": "4.3",
+      "q": "Quina funció predomina en una definició de diccionari?",
+      "options": [
+        "Referencial",
+        "Fàtica",
+        "Expressiva necessàriament"
+      ],
+      "feedback": "La definició aporta informació sobre un concepte."
+    },
+    {
+      "id": "U4-V31-3-04",
+      "ref": "4.3",
+      "q": "Quina funció té «Em sents?» en comprovar una telefonada?",
+      "options": [
+        "Fàtica",
+        "Poètica",
+        "Metalingüística"
+      ],
+      "feedback": "Comprova el funcionament del canal."
+    },
+    {
+      "id": "U4-V31-3-05",
+      "ref": "4.3",
+      "q": "Què indica l'ús de «vosté» en una petició?",
+      "options": [
+        "Una possible relació formal amb el destinatari",
+        "Una varietat exclusivament oriental",
+        "Una errada necessària"
+      ],
+      "feedback": "El tractament pot reflectir distància o cortesia."
+    },
+    {
+      "id": "U4-V31-4-01",
+      "ref": "4.4",
+      "q": "Quina finalitat té sovint l'assaig de Fuster?",
+      "options": [
+        "Estimular la reflexió del lector",
+        "Narrar una aventura fictícia lineal",
+        "Dictar conclusions indiscutibles"
+      ],
+      "feedback": "L'assaig convida a examinar les certeses."
+    },
+    {
+      "id": "U4-V31-4-02",
+      "ref": "4.4",
+      "q": "Quina funció pot tindre una pregunta retòrica en un assaig?",
+      "options": [
+        "Implicar el lector en la reflexió",
+        "Exigir sempre una resposta escrita",
+        "Eliminar qualsevol argument"
+      ],
+      "feedback": "La pregunta retòrica orienta la reflexió."
+    },
+    {
+      "id": "U4-V31-4-03",
+      "ref": "4.4",
+      "q": "Com s'organitza Diccionari per a ociosos?",
+      "options": [
+        "En entrades amb títols que funcionen com a mots de diccionari",
+        "En actes teatrals",
+        "En capítols d'una trama detectivesca"
+      ],
+      "feedback": "La forma de diccionari estructura reflexions assagístiques."
+    },
+    {
+      "id": "U4-V31-4-04",
+      "ref": "4.4",
+      "q": "Què diferencia ironia i insult?",
+      "options": [
+        "La ironia pot qüestionar una idea mitjançant contrast de sentit",
+        "Són necessàriament idèntics",
+        "La ironia mai qüestiona idees"
+      ],
+      "feedback": "La ironia pot revelar contradiccions sense atacar personalment."
+    },
+    {
+      "id": "U4-V31-4-05",
+      "ref": "4.4",
+      "q": "Com convé contextualitzar Fuster?",
+      "options": [
+        "Relacionar la seua obra amb l'assaig i el context cultural de postguerra",
+        "Limitar-se a una data",
+        "Inventar una citació"
+      ],
+      "feedback": "La contextualització explica relacions pertinents."
+    },
+    {
+      "id": "U4-V31-5-01",
+      "ref": "4.5",
+      "q": "«Tots els meus amics ho creuen; per tant, és cert». Quina fal·làcia?",
+      "options": [
+        "Apel·lació a la popularitat",
+        "Ad hominem",
+        "Fals dilema"
+      ],
+      "feedback": "La popularitat d'una afirmació no demostra la seua veritat."
+    },
+    {
+      "id": "U4-V31-5-02",
+      "ref": "4.5",
+      "q": "«Un alumne ha copiat; tots copien». Quina fal·làcia?",
+      "options": [
+        "Generalització precipitada",
+        "Apel·lació a la tradició",
+        "Argument d'autoritat vàlid"
+      ],
+      "feedback": "Un cas no justifica una conclusió universal."
+    },
+    {
+      "id": "U4-V31-5-03",
+      "ref": "4.5",
+      "q": "«Sempre s'ha fet així; per tant, és millor». Quina fal·làcia?",
+      "options": [
+        "Apel·lació a la tradició",
+        "Fals dilema",
+        "Contraargumentació"
+      ],
+      "feedback": "L'antiguitat d'una pràctica no en demostra la qualitat."
+    },
+    {
+      "id": "U4-V31-5-04",
+      "ref": "4.5",
+      "q": "«Des que arribà el director plou més: ell causa la pluja». Quina fal·làcia?",
+      "options": [
+        "Falsa causa",
+        "Ad hominem",
+        "Concessió"
+      ],
+      "feedback": "La successió temporal no demostra causalitat."
+    },
+    {
+      "id": "U4-V31-5-05",
+      "ref": "4.5",
+      "q": "Quina acció redueix el biaix de confirmació?",
+      "options": [
+        "Buscar proves que podrien refutar la nostra idea",
+        "Llegir només fonts afins",
+        "Descartar dades incòmodes"
+      ],
+      "feedback": "Contrastar evidència discrepant ajuda a revisar creences."
+    },
+    {
+      "id": "U4-V31-5-06",
+      "ref": "4.5",
+      "q": "Què és una refutació?",
+      "options": [
+        "Resposta raonada que qüestiona un argument",
+        "Una desqualificació personal",
+        "Una repetició de la tesi sense raons"
+      ],
+      "feedback": "La refutació examina premisses, proves o inferències."
+    },
+    {
+      "id": "U4-V32-001",
+      "ref": "4.1",
+      "q": "Què determina sobretot l’adequació d’un registre?",
+      "options": [
+        "La situació comunicativa i els interlocutors",
+        "La quantitat de síl·labes",
+        "L’origen medieval de la paraula"
+      ],
+      "feedback": "El registre s’ajusta al propòsit, al canal i a la relació entre participants."
+    },
+    {
+      "id": "U4-V32-002",
+      "ref": "4.1",
+      "q": "L’estàndard exclou necessàriament les variants valencianes normatives?",
+      "options": [
+        "No, pot incorporar variants normatives territorials",
+        "Sí, sempre",
+        "Només quan es parla de literatura"
+      ],
+      "feedback": "Una llengua estàndard pot ser pluricèntrica i admetre variants normatives."
+    },
+    {
+      "id": "U4-V32-003",
+      "ref": "4.2",
+      "q": "Quin és el subjecte de «Han arribat tres cartes»?",
+      "options": [
+        "tres cartes",
+        "han arribat",
+        "Subjecte el·líptic jo"
+      ],
+      "feedback": "El sintagma tres cartes concorda en nombre amb el verb i és el subjecte posposat."
+    },
+    {
+      "id": "U4-V32-004",
+      "ref": "4.2",
+      "q": "Quin és el complement directe de «Maria llig una novel·la»?",
+      "options": [
+        "una novel·la",
+        "Maria",
+        "llig"
+      ],
+      "feedback": "El complement directe designa allò que Maria llig."
+    },
+    {
+      "id": "U4-V32-005",
+      "ref": "4.2",
+      "q": "Quina concordança és correcta?",
+      "options": [
+        "Les finestres obertes",
+        "Les finestres obert",
+        "La finestres obertes"
+      ],
+      "feedback": "L’article, el substantiu i l’adjectiu concorden en gènere i nombre."
+    },
+    {
+      "id": "U4-V32-006",
+      "ref": "4.3",
+      "q": "Quin inici és més adequat per a una sol·licitud formal?",
+      "options": [
+        "Us sol·licite informació sobre el procediment",
+        "Ei, passa’m això",
+        "Què fort, tio!"
+      ],
+      "feedback": "La sol·licitud formal requereix un tractament i un lèxic apropiats."
+    },
+    {
+      "id": "U4-V32-007",
+      "ref": "4.3",
+      "q": "Què és una incoherència de registre?",
+      "options": [
+        "Alternar tractaments formals i familiars sense motiu",
+        "Usar un terme tècnic quan és necessari",
+        "Adaptar el vocabulari al destinatari"
+      ],
+      "feedback": "Els canvis de registre sense justificació poden perjudicar l’adequació."
+    },
+    {
+      "id": "U4-V32-008",
+      "ref": "4.4",
+      "q": "Quina actitud afavoreix l’assaig fusterià?",
+      "options": [
+        "La revisió crítica de les idees acceptades",
+        "L’acceptació acrítica de les convencions",
+        "La narració d’una trama detectivesca"
+      ],
+      "feedback": "L’assaig de Fuster interpel·la el lector i posa idees en qüestió."
+    },
+    {
+      "id": "U4-V32-009",
+      "ref": "4.4",
+      "q": "Quina és una manera adequada de comentar una ironia de Fuster?",
+      "options": [
+        "Explicar el contrast entre el sentit literal i la intenció",
+        "Dir només que és divertida",
+        "Atribuir-li qualsevol intenció sense proves"
+      ],
+      "feedback": "La interpretació ha de relacionar l’efecte irònic amb el passatge concret."
+    },
+    {
+      "id": "U4-V32-010",
+      "ref": "4.5",
+      "q": "«O acceptes la meua proposta o no t’importa el centre». Quina fal·làcia és?",
+      "options": [
+        "Fals dilema",
+        "Argument per analogia",
+        "Exemple verificable"
+      ],
+      "feedback": "Presenta dues opcions com si no hi haguera alternatives."
+    },
+    {
+      "id": "U4-V32-011",
+      "ref": "4.5",
+      "q": "«La proposta és falsa perquè qui la defensa em cau malament». Quina fal·làcia?",
+      "options": [
+        "Ad hominem",
+        "Concessió",
+        "Deducció vàlida"
+      ],
+      "feedback": "Ataca la persona en comptes d’examinar les raons de la proposta."
+    },
+    {
+      "id": "U4-V32-012",
+      "ref": "4.5",
+      "q": "Què és el biaix de confirmació?",
+      "options": [
+        "Tendir a buscar informació favorable a les pròpies creences",
+        "Contrastar activament proves contràries",
+        "Canviar de postura davant de proves sòlides"
+      ],
+      "feedback": "El biaix de confirmació afavoreix la selecció o interpretació esbiaixada de les proves."
+    }
+  ]
+}

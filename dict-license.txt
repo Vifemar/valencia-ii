@@ -1,0 +1,1 @@
+Diccionari de Softcatalà, versió 3.0.6. Fitxers originals i llicències completes inclosos. Adaptació: índex de regles per a consulta local. Motor de regles propi, no és Hunspell complet.

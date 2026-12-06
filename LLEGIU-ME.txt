@@ -1,0 +1,4 @@
+VALENCIÀ II · V32
+Obri index.html després de descomprimir tot el ZIP.
+V32: ajudes ortogràfiques del navegador desactivades en camps de text; repàs explicat i comptador en U2–U4; 36 preguntes noves.
+Les funcions del teclat o extensions externes poden ignorar les preferències del web.

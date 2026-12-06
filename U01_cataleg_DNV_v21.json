@@ -1,0 +1,1046 @@
+{
+  "activitats": [
+    {
+      "id": "U01-TON-001",
+      "word": "terra",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «terra» (ter-ra). És plana.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-002",
+      "word": "porta",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «porta» (por-ta). És plana.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-003",
+      "word": "rentaplats",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «rentaplats» (ren-ta-plats). És aguda.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-004",
+      "word": "ferro",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «ferro» (fer-ro). És plana.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-005",
+      "word": "camió",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «camió» (ca-mi-ó). És aguda.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-006",
+      "word": "música",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 2,
+      "feedback": "La paraula és «música» (mú-si-ca). És esdrúixola.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-007",
+      "word": "paper",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «paper» (pa-per). És aguda.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-008",
+      "word": "finestra",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «finestra» (fi-nes-tra). És plana.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-009",
+      "word": "telèfon",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «telèfon» (te-lè-fon). És plana.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-010",
+      "word": "màquina",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 2,
+      "feedback": "La paraula és «màquina» (mà-qui-na). És esdrúixola.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-011",
+      "word": "animal",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «animal» (a-ni-mal). És aguda.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-012",
+      "word": "cadira",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «cadira» (ca-di-ra). És plana.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-013",
+      "word": "història",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 2,
+      "feedback": "La paraula és «història» (his-tò-ri-a). És esdrúixola.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-014",
+      "word": "pèrdua",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 2,
+      "feedback": "La paraula és «pèrdua» (pèr-du-a). És esdrúixola.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-015",
+      "word": "sabata",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «sabata» (sa-ba-ta). És plana.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-016",
+      "word": "ordinador",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «ordinador» (or-di-na-dor). És aguda.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-017",
+      "word": "tècnica",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 2,
+      "feedback": "La paraula és «tècnica» (tèc-ni-ca). És esdrúixola.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-018",
+      "word": "escola",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «escola» (es-co-la). És plana.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-019",
+      "word": "balcó",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «balcó» (bal-có). És aguda.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-TON-020",
+      "word": "fàbrica",
+      "question": "Escolta la paraula. On recau l’accent tònic?",
+      "options": [
+        "Aguda (última síl·laba)",
+        "Plana (penúltima síl·laba)",
+        "Esdrúixola (antepenúltima síl·laba)"
+      ],
+      "correct": 2,
+      "feedback": "La paraula és «fàbrica» (fà-bri-ca). És esdrúixola.",
+      "section": "1.2",
+      "area": "Tonicitat",
+      "kind": "TON"
+    },
+    {
+      "id": "U01-DIF-001",
+      "word": "aire",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «aire» (ai-re). Conté un diftong.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-002",
+      "word": "taula",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «taula» (tau-la). Conté un diftong.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-003",
+      "word": "peu",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «peu» (peu). Conté un diftong.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-004",
+      "word": "boira",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «boira» (boi-ra). Conté un diftong.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-005",
+      "word": "caure",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «caure» (cau-re). Conté un diftong.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-006",
+      "word": "pausa",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «pausa» (pau-sa). Conté un diftong.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-007",
+      "word": "deute",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «deute» (deu-te). Conté un diftong.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-008",
+      "word": "cuina",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «cuina» (cui-na). Conté un diftong.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-009",
+      "word": "feina",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «feina» (fei-na). Conté un diftong.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-010",
+      "word": "quatre",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «quatre» (qua-tre). Conté un diftong.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-011",
+      "word": "poeta",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «poeta» (po-e-ta). Conté un hiat.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-012",
+      "word": "teatre",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «teatre» (te-a-tre). Conté un hiat.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-013",
+      "word": "país",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «país» (pa-ís). Conté un hiat.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-014",
+      "word": "raïm",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «raïm» (ra-ïm). Conté un hiat.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-015",
+      "word": "veí",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «veí» (ve-í). Conté un hiat.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-016",
+      "word": "diari",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «diari» (di-a-ri). Conté un hiat.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-017",
+      "word": "ciència",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «ciència» (ci-èn-ci-a). Conté un hiat.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-018",
+      "word": "poesia",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «poesia» (po-e-si-a). Conté un hiat.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-019",
+      "word": "creació",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 1,
+      "feedback": "La paraula és «creació» (cre-a-ci-ó). Conté un hiat.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIF-020",
+      "word": "aigua",
+      "question": "Escolta la paraula. Quina agrupació vocàlica hi identifiques?",
+      "options": [
+        "Conté algun diftong",
+        "Conté algun hiat"
+      ],
+      "correct": 0,
+      "feedback": "La paraula és «aigua» (ai-gua). Conté un diftong.",
+      "section": "1.2",
+      "area": "Diftongs i hiats",
+      "kind": "DIF"
+    },
+    {
+      "id": "U01-DIC-001",
+      "word": "terra",
+      "question": "Escolta la paraula i escriu-la amb l’ortografia normativa.",
+      "options": [],
+      "correct": 0,
+      "feedback": "La grafia normativa és «terra».",
+      "section": "1.2",
+      "area": "Dictat",
+      "kind": "DIC"
+    },
+    {
+      "id": "U01-DIC-002",
+      "word": "porta",
+      "question": "Escolta la paraula i escriu-la amb l’ortografia normativa.",
+      "options": [],
+      "correct": 0,
+      "feedback": "La grafia normativa és «porta».",
+      "section": "1.2",
+      "area": "Dictat",
+      "kind": "DIC"
+    },
+    {
+      "id": "U01-DIC-003",
+      "word": "rentaplats",
+      "question": "Escolta la paraula i escriu-la amb l’ortografia normativa.",
+      "options": [],
+      "correct": 0,
+      "feedback": "La grafia normativa és «rentaplats».",
+      "section": "1.2",
+      "area": "Dictat",
+      "kind": "DIC"
+    },
+    {
+      "id": "U01-DIC-004",
+      "word": "ferro",
+      "question": "Escolta la paraula i escriu-la amb l’ortografia normativa.",
+      "options": [],
+      "correct": 0,
+      "feedback": "La grafia normativa és «ferro».",
+      "section": "1.2",
+      "area": "Dictat",
+      "kind": "DIC"
+    },
+    {
+      "id": "U01-DIC-005",
+      "word": "mel",
+      "question": "Escolta la paraula i escriu-la amb l’ortografia normativa.",
+      "options": [],
+      "correct": 0,
+      "feedback": "La grafia normativa és «mel».",
+      "section": "1.2",
+      "area": "Dictat",
+      "kind": "DIC"
+    },
+    {
+      "id": "U01-DIC-006",
+      "word": "col·legi",
+      "question": "Escolta la paraula i escriu-la amb l’ortografia normativa.",
+      "options": [],
+      "correct": 0,
+      "feedback": "La grafia normativa és «col·legi».",
+      "section": "1.2",
+      "area": "Dictat",
+      "kind": "DIC"
+    },
+    {
+      "id": "U01-DIC-007",
+      "word": "raïm",
+      "question": "Escolta la paraula i escriu-la amb l’ortografia normativa.",
+      "options": [],
+      "correct": 0,
+      "feedback": "La grafia normativa és «raïm».",
+      "section": "1.2",
+      "area": "Dictat",
+      "kind": "DIC"
+    },
+    {
+      "id": "U01-DIC-008",
+      "word": "cançó",
+      "question": "Escolta la paraula i escriu-la amb l’ortografia normativa.",
+      "options": [],
+      "correct": 0,
+      "feedback": "La grafia normativa és «cançó».",
+      "section": "1.2",
+      "area": "Dictat",
+      "kind": "DIC"
+    },
+    {
+      "id": "U01-DIC-009",
+      "word": "qüestió",
+      "question": "Escolta la paraula i escriu-la amb l’ortografia normativa.",
+      "options": [],
+      "correct": 0,
+      "feedback": "La grafia normativa és «qüestió».",
+      "section": "1.2",
+      "area": "Dictat",
+      "kind": "DIC"
+    },
+    {
+      "id": "U01-DIC-010",
+      "word": "història",
+      "question": "Escolta la paraula i escriu-la amb l’ortografia normativa.",
+      "options": [],
+      "correct": 0,
+      "feedback": "La grafia normativa és «història».",
+      "section": "1.2",
+      "area": "Dictat",
+      "kind": "DIC"
+    }
+  ],
+  "cataleg": [
+    {
+      "id": "U01-TON-001",
+      "word": "terra",
+      "file": "terra.mp3",
+      "confirmed": true,
+      "answer": 1
+    },
+    {
+      "id": "U01-TON-002",
+      "word": "porta",
+      "file": "porta.mp3",
+      "confirmed": true,
+      "answer": 1
+    },
+    {
+      "id": "U01-TON-003",
+      "word": "rentaplats",
+      "file": "rentaplats.mp3",
+      "confirmed": true,
+      "answer": 0
+    },
+    {
+      "id": "U01-TON-004",
+      "word": "ferro",
+      "file": "ferro.mp3",
+      "confirmed": true,
+      "answer": 1
+    },
+    {
+      "id": "U01-TON-005",
+      "word": "camió",
+      "file": "camió.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-TON-006",
+      "word": "música",
+      "file": "música.mp3",
+      "confirmed": false,
+      "answer": 2
+    },
+    {
+      "id": "U01-TON-007",
+      "word": "paper",
+      "file": "paper.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-TON-008",
+      "word": "finestra",
+      "file": "finestra.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-TON-009",
+      "word": "telèfon",
+      "file": "telèfon.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-TON-010",
+      "word": "màquina",
+      "file": "màquina.mp3",
+      "confirmed": false,
+      "answer": 2
+    },
+    {
+      "id": "U01-TON-011",
+      "word": "animal",
+      "file": "animal.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-TON-012",
+      "word": "cadira",
+      "file": "cadira.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-TON-013",
+      "word": "història",
+      "file": "història.mp3",
+      "confirmed": false,
+      "answer": 2
+    },
+    {
+      "id": "U01-TON-014",
+      "word": "pèrdua",
+      "file": "pèrdua.mp3",
+      "confirmed": false,
+      "answer": 2
+    },
+    {
+      "id": "U01-TON-015",
+      "word": "sabata",
+      "file": "sabata.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-TON-016",
+      "word": "ordinador",
+      "file": "ordinador.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-TON-017",
+      "word": "tècnica",
+      "file": "tècnica.mp3",
+      "confirmed": false,
+      "answer": 2
+    },
+    {
+      "id": "U01-TON-018",
+      "word": "escola",
+      "file": "escola.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-TON-019",
+      "word": "balcó",
+      "file": "balcó.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-TON-020",
+      "word": "fàbrica",
+      "file": "fàbrica.mp3",
+      "confirmed": false,
+      "answer": 2
+    },
+    {
+      "id": "U01-DIF-001",
+      "word": "aire",
+      "file": "aire.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIF-002",
+      "word": "taula",
+      "file": "taula.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIF-003",
+      "word": "peu",
+      "file": "peu.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIF-004",
+      "word": "boira",
+      "file": "boira.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIF-005",
+      "word": "caure",
+      "file": "caure.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIF-006",
+      "word": "pausa",
+      "file": "pausa.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIF-007",
+      "word": "deute",
+      "file": "deute.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIF-008",
+      "word": "cuina",
+      "file": "cuina.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIF-009",
+      "word": "feina",
+      "file": "feina.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIF-010",
+      "word": "quatre",
+      "file": "quatre.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIF-011",
+      "word": "poeta",
+      "file": "poeta.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-DIF-012",
+      "word": "teatre",
+      "file": "teatre.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-DIF-013",
+      "word": "país",
+      "file": "país.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-DIF-014",
+      "word": "raïm",
+      "file": "raïm.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-DIF-015",
+      "word": "veí",
+      "file": "veí.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-DIF-016",
+      "word": "diari",
+      "file": "diari.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-DIF-017",
+      "word": "ciència",
+      "file": "ciència.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-DIF-018",
+      "word": "poesia",
+      "file": "poesia.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-DIF-019",
+      "word": "creació",
+      "file": "creació.mp3",
+      "confirmed": false,
+      "answer": 1
+    },
+    {
+      "id": "U01-DIF-020",
+      "word": "aigua",
+      "file": "aigua.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIC-001",
+      "word": "terra",
+      "file": "terra.mp3",
+      "confirmed": true,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIC-002",
+      "word": "porta",
+      "file": "porta.mp3",
+      "confirmed": true,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIC-003",
+      "word": "rentaplats",
+      "file": "rentaplats.mp3",
+      "confirmed": true,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIC-004",
+      "word": "ferro",
+      "file": "ferro.mp3",
+      "confirmed": true,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIC-005",
+      "word": "mel",
+      "file": "mel1.mp3",
+      "confirmed": true,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIC-006",
+      "word": "col·legi",
+      "file": "col·legi.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIC-007",
+      "word": "raïm",
+      "file": "raïm.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIC-008",
+      "word": "cançó",
+      "file": "cançó.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIC-009",
+      "word": "qüestió",
+      "file": "qüestió.mp3",
+      "confirmed": false,
+      "answer": 0
+    },
+    {
+      "id": "U01-DIC-010",
+      "word": "història",
+      "file": "història.mp3",
+      "confirmed": false,
+      "answer": 0
+    }
+  ]
+}
