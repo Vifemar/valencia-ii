@@ -88,6 +88,19 @@ function style16(t){const out=[];const add=(m,msg)=>out.push({type:'Cohesió',ms
  const words=new Map();for(const m of t.matchAll(/\p{L}{5,}/gu)){const k=m[0].toLowerCase();if(!words.has(k))words.set(k,[]);words.get(k).push(m)}for(const [k,ms] of words){if(ms.length>=4&&ms.at(-1).index-ms[0].index<550){add(ms.at(-1),'«'+k+'» apareix '+ms.length+' vegades en el text. Comprova si la repetició és necessària o si pots usar una referència equivalent. Els termes tècnics poden repetir-se legítimament.')}}
  return out;}
 
+function interrogatius37(t){
+ const out=[],seen=new Set();
+ const rules=[
+ /(?:^|[.!?\n:«“])\s*(?:[¿¡—–]\s*)?(que)(?=\s+tal\s*\?)/giu,
+ /(?<!\p{L})(?:hola|ola|bon dia|bona vesprada|bona nit)\s*,\s*(que)(?=\s+tal\s*\?)/giu,
+ /(?:^|[.!?\n:«“])\s*(?:[¿¡—–]\s*)?(que)(?=\s+(?:és\s+(?:això|allò)|vol\s+dir|significa|has\s+fet|ha\s+passat|t'ha\s+passat|t’ha\s+passat|fas\s+ara)\s*\?)/giu,
+ /(?:^|[.!?\n:«“])\s*(?:[¿¡—–]\s*)?(?:de|amb|en|a|per a|per)\s+(que)(?=\s+(?:serveix|es tracta|parles|parlem|consisteix|penses)\s*\?)/giu,
+ /(?<!\p{L})(?:no sé|no sabem|no saps|no sap|no saben)\s+(que)(?=\s+(?:fer|dir|pensar|respondre)(?!\p{L}))/giu
+ ];
+ for(const rx of rules)for(const m of t.matchAll(rx)){const start=m.index+m[0].length-m[1].length;if(seen.has(start))continue;seen.add(start);const replacement=m[1][0]==='Q'?'Què':'què';out.push({type:'Accentuació',msg:'«'+m[1]+'» → «'+replacement+'»: en aquesta construcció interrogativa, el pronom tònic porta accent greu. No el confongues amb la conjunció àtona «que».',start,end:start+m[1].length});}
+ return out;
+}
+
 function g9report(t,lo,hi,k,i){const n=wWords(t).length,issues=[],hints=[],refs=new Map();const ref=(label,url)=>refs.set(label,url);const add=(type,msg,m,offset=0,length=null)=>issues.push({type,msg,start:m?m.index+offset:null,end:m?m.index+offset+(length??m[0].length):null});
 if(Number.isFinite(lo)&&(n<lo||n>hi))add('Extensió',`${n} paraules; se’n demanen ${lo}–${hi}. ${n<lo?'En falten '+(lo-n):'En sobren '+(n-hi)}.`);
 // Punctuation at the beginning of a text or paragraph, not opening quotation marks.
@@ -103,6 +116,7 @@ for(const m of t.matchAll(/(?<!\p{L})es\s+(un|una|el|la|molt|important|necessari
 if(n&&!/[.!?…][»”’)]?$/.test(t.trim())&&i!==0)add('Puntuació','Comprova si cal puntuació final.');
 if(g8concepts[k]?.[i]){g8concepts[k][i].forEach((g,j)=>{if(!g.some(x=>norm(t).includes(norm(x))))hints.push(g13concepts[k][i][j])});if(i===0){for(const m of t.matchAll(/(?<!\p{L})(?:(?:molt|massa|ben|un poc)\s+)?(?:bonic[as]?|preci[oó]s(?:a|os|es)?|avorrit[as]?|interessant[s]?)(?!\p{L})|(?<!\p{L})(?:crec|pense|opine|m[’']agrada)(?!\p{L})/giu))add('Adequació','«'+m[0]+'»: possible valoració personal. Comprova que formules el tema, no una opinió.',m);ref('Unitat 2 · 2.3. Formulació del tema','unitat-2.pdf#page=12')}ref('Unitat 1 · '+g7data[k].qs[i][5]+' · Contingut relacionat', 'unitat-1.pdf#page='+(g7data[k].qs[i][5]==='1.1'?2:9))}
 for(const s of valSpellIssues(t))issues.push(s);
+for(const q of interrogatius37(t))issues.push(q);
 for(const g of [...grammar12(t),...grammar16(t),...style16(t)])issues.push(g);
 if(issues.some(x=>x.type==='Cohesió'))ref('Unitat 1 · 1.3. Propietats textuals','unitat-1.pdf#page=10');
 if(issues.some(x=>x.type==='Gramàtica'))ref('Unitat 4 · 4.2. Morfologia nominal i sintaxi','manual-trimestre.pdf');
